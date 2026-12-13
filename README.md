@@ -140,11 +140,10 @@ I am passionate about building intelligent AI systems, scalable machine learning
 
 ## 💼 Professional Experience
 
-- **Application & Data Engineer** — Anglian Water Services, UK
-- **Junior Software Engineer** — Sheer Solutions Ltd, UK
-- **AI / Data Engineering Experience** — Ladybird Ltd, UK
-- **Data Analyst Intern** — Think Pacific
-- **Junior Software Intern** — People Tech Group
+- **Data Scientist** — Anglian Water Services, UK
+- **AI Engineer** — Ladybird Ltd, UK
+- **AI & ML Engineer** — People Tech Group
+- **Database Administrator** — People Tech Group
 
 ---
 
