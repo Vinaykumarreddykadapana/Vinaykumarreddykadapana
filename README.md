@@ -15,7 +15,7 @@
 
 ## 👋 About Me
 
-I am an Application & Data Engineer at Anglian Water Services and an MSc Data Science graduate from Teesside University, UK.
+I am an Data Scientist at Anglian Water Services and an MSc Data Science graduate from Teesside University, UK.
 
 I am passionate about building intelligent AI systems, scalable machine learning pipelines, and cloud-based data solutions that solve real-world business problems.
 
